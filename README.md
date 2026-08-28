@@ -32,7 +32,7 @@ English C1.
 
 <p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,fastapi,django,postgres,docker,git,gitlab,linux,bash,nginx" />
+    <img src="https://skillicons.dev/icons?i=python,fastapi,django,postgres,docker,git,gitlab,linux,bash />
   </a>
 </p>
 
