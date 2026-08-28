@@ -2,8 +2,6 @@
 
 Event-driven backend systems, message brokers, internal infrastructure.
 
-🟢 **Open to work** — remote or relocation
-
 ---
 
 ### What I've built
